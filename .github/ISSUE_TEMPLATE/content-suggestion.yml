@@ -1,0 +1,15 @@
+name: Content suggestion
+description: Suggest a better task, resource or topic
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where should it go?
+      placeholder: Week 9, Day 61

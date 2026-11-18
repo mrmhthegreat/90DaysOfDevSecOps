@@ -1,0 +1,17 @@
+name: Broken or outdated link
+description: Report a dead link, deprecated tool or outdated command
+labels: [maintenance]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: File and day/week
+      placeholder: weeks/week-05-cicd.md, Day 32
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong and what should replace it?
+    validations:
+      required: true
