@@ -2,7 +2,6 @@
 
 A free, hands-on, **project-driven** 90-day plan that takes you from Linux basics to shipping a secure, observable, GitOps-deployed application on Kubernetes, and gives you a portfolio to prove it.
 
-> Inspired by [90DaysOfCyberSecurity](https://github.com/farhanashrafdev/90DaysOfCyberSecurity) (MIT). This repo keeps the "one plan, 90 days, free resources" idea and adds daily tasks, proof-of-work, weekly checkpoints, a shared sample app and a graded capstone.
 
 ## What makes this different
 | | Typical link-list roadmap | This repo |
